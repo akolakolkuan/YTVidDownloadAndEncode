@@ -1,0 +1,10 @@
+{
+    "name": "video-downloader",
+    "version": "1.0.0",
+    "type": "module",
+    "main": "index.js",
+    "dependencies": {
+        "fluent-ffmpeg": "^2.1.3",
+        "uuid": "^13.0.0"
+    }
+}
